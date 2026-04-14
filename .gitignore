@@ -43,3 +43,16 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+
+# Платформы, которые не используем в данной работе
+android/
+ios/
+linux/
+macos/
+windows/
+# IDE и системные файлы
+test/
+.idea/
+*.iml
+.DS_Store
