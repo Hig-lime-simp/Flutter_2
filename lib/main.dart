@@ -11,7 +11,7 @@ void main() {
             gradient: LinearGradient(
               begin: AlignmentGeometry
                   .topCenter,
-              end: AlignmentGeometry
+              end: AlignmentGeometry // comment for fun
                   .bottomCenter,
               colors: [
                 const Color.fromARGB(
