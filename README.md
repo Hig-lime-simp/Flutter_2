@@ -1,17 +1,44 @@
-# first_flutter_app
+# Flutter Lab 2: Hello Student!
 
-A new Flutter project.
+## Описание
+Простое одностраничное приложение на Flutter, которое отображает приветствие, имя студента и номер группы. Приложение демонстрирует базовые виджеты, работу с состоянием (setState) и стилизацию интерфейса с использованием градиентного фона.
 
-## Getting Started
+## Информация об авторе
+* **ФИО:** Грошев Н.А.
+* **Группа:** ИСП-232
 
-This project is a starting point for a Flutter application.
+## Стек и версии
+* **Flutter:** 3.41.6
+* **Dart:** 3.11.4
+* **Платформа:** Web (Edge)
+* **IDE:** VS Code
 
-A few resources to get you started if this is your first Flutter project:
+## Скриншот приложения
+![Скриншот приложения](img\step9_GRoshev.png)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Как запустить
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Склонировать репозиторий:
+   ```bash
+   git clone <URL_вашего_репозитория>
+   ```
+2. Перейти в папку проекта:
+   ```bash
+   cd hello_student
+   ```
+3. Установить зависимости:
+   ```bash
+   flutter pub get
+   ```
+4. Запустить приложение в Chrome:
+   ```bash
+   flutter run -d chrome
+   ```
+
+## Что изучили
+1. Структуру проекта Flutter и роль файла `main.dart`.
+2. Основы иерархии виджетов (`MaterialApp` → `Scaffold` → `Container` → `Text`).
+3. Управление состоянием с помощью `StatefulWidget` и метода `setState()`.
+4. Стилизацию компонентов: настройку цветов, градиентов и шрифтов.
+5. Использование инструментов VS Code: Hot Reload, DevTools и инспектор виджетов.
+```
