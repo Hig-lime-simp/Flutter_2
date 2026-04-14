@@ -5,8 +5,39 @@ void main() {
     MaterialApp(
       debugShowCheckedModeBanner: false,
       home: (Scaffold(
-        body: Center(
-          child: Text("Hello world!"),
+        // backgroundColor: Colors.green,
+        body: Container(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: AlignmentGeometry
+                  .topCenter,
+              end: AlignmentGeometry
+                  .bottomCenter,
+              colors: [
+                const Color.fromARGB(
+                  203,
+                  77,
+                  137,
+                  9,
+                ),
+                const Color.fromARGB(
+                  141,
+                  139,
+                  195,
+                  74,
+                ),
+                const Color.fromARGB(
+                  152,
+                  117,
+                  200,
+                  23,
+                ),
+              ],
+            ),
+          ),
+          child: Center(
+            child: Text("Hello world!"),
+          ),
         ),
       )),
     ), //Тут еще и текстовое обозначение скобок! гиммик но приятно
